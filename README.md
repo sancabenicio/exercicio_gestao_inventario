@@ -1,1 +1,1 @@
-# exercicio_gestao_inventario
+# gestao-inventario-app
